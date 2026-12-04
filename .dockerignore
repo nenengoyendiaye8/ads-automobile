@@ -1,0 +1,5 @@
+pptx-gen/
+*.zip
+*.pptx
+.git/
+node_modules/
